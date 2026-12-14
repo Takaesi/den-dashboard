@@ -1,0 +1,27 @@
+{
+  "name": "den-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "node server.mjs --dev",
+    "build": "vite build",
+    "start": "npm run build && node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:ui": "node test/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.3.2",
+    "fast-xml-parser": "^5.12.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.1",
+    "vite": "^7.3.8"
+  }
+}
